@@ -19,6 +19,7 @@ class Calculator:
             raise ValueError("Нельзя делить на ноль!")
         return a / b
 
+    print("hello")
 
 
 
